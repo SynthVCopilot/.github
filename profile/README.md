@@ -2,6 +2,14 @@
 
 **为 Synthesizer V 构建 AI 辅助工具生态。**
 
+> [!IMPORTANT]
+> **🎉 生态重大更新公告：新增 Gemini 等原生音频模态听审闭环支持**
+>
+> SynthV Copilot 生态迎来面向 **Gemini** 及其他原生音频理解模型的大版本更新：
+> - **Toneshuttle 声梭（`synthv-toolbox` v0.3.0）**：通过本地 HTTP MCP 开放 SynthV 进程级回环捕获、有界音频切片、A/B 对比与按需内联音频预览；
+> - **SynthV Agent Bridge（`v0.4.0`）**：在保持协议 v3 与宿主中立 6 工具架构的基础上，补充音频能力宿主的时间轴对齐与听觉闭环规范；
+> - **SynthVCopilot SKILLS（`v2.0`）**：新增 `synthv-audio-critique` 听觉闭环技能（干声/伴奏直诊、参考原唱扒腔、LRC 逐字对齐），并全面对齐 SynthV 2.3.0。
+
 ---
 
 ## 关于我们
@@ -89,6 +97,14 @@ SynthV Copilot 是创作者自发组建的非营利性组织，与 Dreamtonics �
 
 <details>
 <summary>English</summary>
+
+> [!IMPORTANT]
+> **🎉 Ecosystem Major Release Announcement: Native Audio-Modality Listening Loop for Gemini & Audio-Capable Hosts**
+>
+> SynthV Copilot introduces a major ecosystem release designed for **Gemini** and other native audio-understanding models:
+> - **Toneshuttle (`synthv-toolbox` v0.3.0)**: exposes process-isolated SynthV clip capture, bounded local audio slicing, latency-aligned A/B comparison, and opt-in inline MCP audio previews over local HTTP MCP;
+> - **SynthV Agent Bridge (`v0.4.0`)**: adds audio-capable host workflows, responsibility boundaries, and prompts while preserving Protocol v3 and the host-neutral six-tool runtime;
+> - **SynthVCopilot SKILLS (`v2.0`)**: introduces `synthv-audio-critique` (direct vocal critique, phrase-window reference breakdown, audio-assisted LRC/multi-track alignment) and aligns `synthv-agent` with SynthV 2.3.0.
 
 ## About
 
